@@ -223,7 +223,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </div>
         <div className="footer-links">
           <a href={notesUrl}>{t.footer.notes}</a>
-          <a href={CHECKSUMS_URL}>SHA256SUMS</a>
           <a href="https://github.com/Seung-o/parable-app">GitHub</a>
           <LangSwitch to={other} label={t.switchLang.label} className="lang-switch" />
         </div>
